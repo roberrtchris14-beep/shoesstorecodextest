@@ -1,0 +1,20 @@
+{
+  "name": "shoesstorecodextest",
+  "version": "1.0.0",
+  "description": "Shoes e-commerce backend API using Express and in-memory data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "api",
+    "shoes",
+    "ecommerce"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
